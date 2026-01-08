@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Walk - India</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Georgia", serif;
+        background-color: #f9f2e7;
+        color: #3b2f22;
+    }
+
+    header {
+        background-color: #d4b996;
+        padding: 18px;
+        text-align: center;
+        font-size: 36px;
+        font-weight: bold;
+        border-bottom: 4px solid #b08968;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        padding: 12px;
+        background-color: #e4c9a6;
+        font-size: 20px;
+        border-bottom: 2px solid #b08968;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #3b2f22;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #7c4a12;
+    }
+
+    .banner {
+        background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Taj_Mahal_in_March_2004.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 420px;
+        position: relative;
+    }
+
+    .banner-text {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        background-color: rgba(0, 0, 0, 0.45);
+        color: white;
+        padding: 20px;
+        font-size: 36px;
+        border-radius: 6px;
+    }
+
+    section {
+        padding: 45px 60px;
+    }
+
+    .title {
+        font-size: 34px;
+        font-weight: bold;
+        margin-bottom: 14px;
+        color: #7c4a12;
+    }
+
+    p {
+        font-size: 20px;
+        line-height: 31px;
+        text-align: justify;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 28px;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: white;
+        border: 2px solid #d1b38c;
+        border-radius: 7px;
+        overflow: hidden;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.04);
+    }
+
+    .card img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .card-body {
+        padding: 14px;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        color: #3b2f22;
+    }
+
+    .details {
+        margin-top: 40px;
+    }
+
+    .details h3 {
+        font-size: 30px;
+        color: #7c4a12;
+        margin-bottom: 14px;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 2px solid #b08968;
+        border-radius: 6px;
+        font-size: 18px;
+        background: #fffdfa;
+    }
+
+    button {
+        padding: 12px 22px;
+        background-color: #7c4a12;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+        border-radius: 6px;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background-color: #59350c;
+    }
+
+    footer {
+        text-align: center;
+        background-color: #d4b996;
+        padding: 18px;
+        font-size: 18px;
+        border-top: 3px solid #b08968;
+        margin-top: 40px;
+    }
+
+</style>
+</head>
+<body>
+
+<header>HERITAGE WALK - INDIA</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#sites">Sites</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="banner">
+    <div class="banner-text">Explore India's Timeless Heritage</div>
+</div>
+
+<section id="about">
+    <div class="title">About</div>
+    <p>
+        India is one of the world's oldest and richest civilizations, home to timeless monuments, royal forts,
+        intricate temples, ancient caves, and UNESCO-recognized cultural sites. The Heritage Walk project
+        showcases these historical landmarks that reflect India’s architectural brilliance, dynastic legacies,
+        cultural advancements, and spiritual depth. Each monument narrates stories of empires, trade,
+        craftsmanship, devotion, and artistry. Through this digital walk, visitors can explore heritage
+        destinations, admire their details, and learn the importance of preserving cultural identity.
+    </p>
+</section>
+
+<section id="sites">
+    <div class="title">Indian Heritage Sites</div>
+
+    <div class="gallery">
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg"><div class="card-body">Taj Mahal</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Qutub_Minar_in_the_monsoons_07.jpg"><div class="card-body">Qutub Minar</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Hampi_virupaksha_temple.jpg"><div class="card-body">Hampi Temples</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/9/95/City_Palace%2C_Jaipur_2016.jpg"><div class="card-body">Jaipur City Palace</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Konark_Sun_Temple%2C_India.jpg"><div class="card-body">Konark Sun Temple</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Khajuraho-temple.jpg"><div class="card-body">Khajuraho Temples</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Grishneshwar_Temple%2C_Aurangabad.jpg"><div class="card-body">Ajanta & Ellora</div></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Red_Fort_in_Delhi_03-2016_img3.jpg"><div class="card-body">Red Fort</div></div>
+    </div>
+</section>
+
+<section id="details" class="details">
+    <div class="title">Details of Sites</div>
+
+    <h3>1. Taj Mahal, Agra</h3>
+    <p>
+        Built by Emperor Shah Jahan in memory of Mumtaz Mahal, the Taj Mahal is an immortal symbol of love.
+        Constructed using Makrana marble, it features perfect symmetry, pietra dura inlay work, calligraphy panels
+        and landscaped gardens. Recognized by UNESCO, it attracts millions of visitors annually.
+    </p>
+
+    <h3>2. Qutub Minar, Delhi</h3>
+    <p>
+        A 73-meter minaret built by Qutb-ud-din Aibak in 1193, showcasing Indo-Islamic architecture. The red sandstone
+        carvings and inscriptions make it a monumental record of the Delhi Sultanate Era.
+    </p>
+
+    <h3>3. Hampi Temples, Karnataka</h3>
+    <p>
+        Once the capital of Vijayanagara Empire, Hampi is home to the Virupaksha Temple, stone chariots, musical pillars,
+        royal enclosures, sacred bazaars and irrigation systems. Listed as a UNESCO heritage site.
+    </p>
+
+    <h3>4. Jaipur City Palace, Rajasthan</h3>
+    <p>
+        A blend of Rajput, Mughal and European architecture, the palace complex contains courtyards, museums,
+        armory halls and royal galleries that narrate the rich legacy of the Kachwaha Rajputs.
+    </p>
+
+    <h3>5. Konark Sun Temple, Odisha</h3>
+    <p>
+        A 13th-century marvel designed as a colossal chariot dedicated to the Sun God. The temple features intricately
+        carved wheels, horses and sculptures depicting celestial and cultural themes.
+    </p>
+
+    <h3>6. Khajuraho Temples, Madhya Pradesh</h3>
+    <p>
+        Famous for their Nagara-style architecture, erotic sculptures and symbolic carvings representing life, spirituality
+        and celestial harmony. Built by the Chandela dynasty.
+    </p>
+
+    <h3>7. Ajanta & Ellora Caves, Maharashtra</h3>
+    <p>
+        Carved between 200 BC and 600 CE, these caves contain Buddhist monasteries, chaityas, paintings, frescoes
+        and monumental sculptures representing ancient Indian craftsmanship.
+    </p>
+
+    <h3>8. Red Fort, Delhi</h3>
+    <p>
+        Built by Shah Jahan in 1648, the fort is an iconic Mughal site featuring the Diwan-i-Khas, Diwan-i-Aam,
+        Rang Mahal and imperial court complexes. It symbolizes India’s sovereignty.
+    </p>
+</section>
+
+<section id="contact">
+    <div class="title">Contact Us</div>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © Heritage Walk | Celebrating India's Cultural Legacy
+</footer>
+
+</body>
+</html>
